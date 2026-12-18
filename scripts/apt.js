@@ -97,7 +97,7 @@ function applayShr() {
     var sumCst = 0;
     var sumShr = 0;
     var sumShrAct = 0;
-    var remain1401 = 3295994.7;
+    var remain1401 = 3295994.7+850000;
     var todayDate;
 
 
